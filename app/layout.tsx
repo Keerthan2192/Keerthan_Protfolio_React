@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import { ClientShell } from "@/components/client-shell";
 import "@/styles/globals.css";
 import Analytics from "./analytics";
+import Script from "next/script";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -28,7 +29,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} font-sans antialiased`}>
-        <Analytics />
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-XG3E36PM2H"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XG3E36PM2H');
+    `}
+        </Script>
         <ClientShell>{children}</ClientShell>
       </body>
     </html>
