@@ -10,7 +10,7 @@ export default function PortfolioPage() {
     <section className="container-section">
       <SectionHeading
         eyebrow="Portfolio"
-        title="Selected work"
+        title="Some of my finest work"
         description="A mix of production products and practical builds focused on responsive UI, performance, and real user value."
       />
 
@@ -42,7 +42,7 @@ export default function PortfolioPage() {
                 ))}
               </div>
 
-              <div className="flex flex-wrap gap-3">
+              {/* <div className="flex flex-wrap gap-3">
                 <Link
                   href={project.github}
                   target="_blank"
@@ -61,7 +61,7 @@ export default function PortfolioPage() {
                   <ArrowUpRight size={16} />
                   Live Preview
                 </Link>
-              </div>
+              </div> */}
             </div>
           </GlassCard>
         ))}

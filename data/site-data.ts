@@ -7,7 +7,7 @@ export const siteData = {
     title: "Full Stack Developer",
     subtitle:
       "Full stack developer experienced in React, React Native, Node.js, Express, MySQL, and RESTful APIs with a strong eye for responsive UI and performance.",
-    tagline: "Hi I am Keerthan a",
+    tagline: "Hi I am Keerthan",
     about:
       "I build polished web and mobile experiences that stay fast, readable, and practical. My work sits at the intersection of responsive frontend systems, reliable backend services, and thoughtful product detail.",
     longBio:
@@ -61,7 +61,15 @@ export const siteData = {
     {
       title: "Frontend Systems",
       level: 92,
-      skills: ["React.js", "Next.js", "React Native", "Redux", "Material UI", "HTML5", "CSS3"],
+      skills: [
+        "React.js",
+        "Next.js",
+        "React Native",
+        "Redux",
+        "Material UI",
+        "HTML5",
+        "CSS3",
+      ],
     },
     {
       title: "Backend Services",
@@ -71,23 +79,63 @@ export const siteData = {
     {
       title: "Workflow and Tooling",
       level: 82,
-      skills: ["Git", "Postman", "Linux CLI", "AWS EC2", "AWS S3", "Jenkins", "CI/CD"],
+      skills: [
+        "Git",
+        "Postman",
+        "Linux CLI",
+        "AWS EC2",
+        "AWS S3",
+        "Jenkins",
+        "CI/CD",
+      ],
     },
     {
       title: "Data and Libraries",
       level: 78,
-      skills: ["Python", "Pandas", "NumPy", "LangChain", "Excel", "Power BI", "WordPress"],
+      skills: [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "LangChain",
+        "Excel",
+        "Power BI",
+        "WordPress",
+      ],
     },
   ],
   projects: [
+    {
+      title: "RAG in Help Ticket",
+      description:
+        "Implemented a Retrieval-Augmented Generation (RAG) system to enhance help ticket resolution by providing context-aware responses.",
+      techStack: ["Node.js", "Express.js", "LangChain.js", "MySQL"],
+      image: "/projects/help.png",
+      github: "#",
+      live: "#",
+    },
     {
       title: "Dhruva",
       description:
         "A stock analysis web application where I developed responsive modules, strengthened frontend consistency, and contributed to scalable full stack workflows.",
       techStack: ["React.js", "Material UI", "Node.js", "Express.js", "MySQL"],
       image: "/projects/dhruva.png",
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "FinPlan Web Application",
+      description:
+        "A performance-minded financial web app improved with redesigned calculators, debounced search, and backend pagination for faster data-heavy workflows.",
+      techStack: [
+        "React.js",
+        "Node.js",
+        "MySQL",
+        "Pagination",
+        "Search Optimization",
+      ],
+      image: "/projects/finplan.png",
       github: "https://github.com/Keerthan2192",
-      live: "https://keerthanz.com",
+      live: "#",
     },
     {
       title: "FinPlan Mobile App",
@@ -96,25 +144,40 @@ export const siteData = {
       techStack: ["React Native", "Redux", "Node.js", "Express.js", "MySQL"],
       image: "/projects/finplan-mobile.svg",
       github: "https://github.com/Keerthan2192",
-      live: "https://keerthanz.com",
+      live: "#",
     },
     {
-      title: "FinPlan Web Application",
+      title: "Shivoham Shiva Temple",
       description:
-        "A performance-minded financial web app improved with redesigned calculators, debounced search, and backend pagination for faster data-heavy workflows.",
-      techStack: ["React.js", "Node.js", "MySQL", "Pagination", "Search Optimization"],
-      image: "/projects/finplan.png",
+        "A temple management website built with WordPress and Elementor, featuring responsive design, multilingual support, and integrated booking forms.",
+      techStack: ["WordPress", "Elementor", "PHP", "MySQL", "Multilingual"],
+      image: "/projects/temple.png",
       github: "https://github.com/Keerthan2192",
-      live: "https://keerthanz.com",
+      live: "#",
+    },
+    {
+      title: "AiR Atman in Ravi",
+      description:
+        "A spiritual community website built with WordPress and Elementor, featuring responsive design, multilingual support, and integrated event management.",
+      techStack: ["WordPress", "Elementor", "PHP", "MySQL", "Multilingual"],
+      image: "/projects/air.png",
+      github: "https://github.com/Keerthan2192",
+      live: "#",
     },
     {
       title: "Object Detection App",
       description:
         "An assistive mobile application for visually impaired users using real-time object detection, optimized API communication, and voice feedback.",
-      techStack: ["React Native", "Expo Speech", "Object Detection", "Mobile UX"],
+      techStack: [
+        "React Native",
+        "Expo Speech",
+        "Object Detection",
+        "Mobile UX",
+        "TensorFlow.js",
+      ],
       image: "/projects/image.webp",
       github: "https://github.com/Keerthan2192",
-      live: "https://keerthanz.com",
+      live: "#",
     },
   ],
 } as const;
