@@ -1,0 +1,15 @@
+<svg width="960" height="1080" viewBox="0 0 960 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1080" rx="56" fill="url(#paint0_linear_1_2)"/>
+  <circle cx="480" cy="350" r="170" fill="rgba(255,255,255,0.12)"/>
+  <path d="M250 890C282.827 726.976 367.38 646 480 646C592.62 646 677.173 726.976 710 890" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="480" cy="350" r="146" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <path d="M275 888C306.735 742.578 380.153 676 480 676C579.847 676 653.265 742.578 685 888" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <text x="50%" y="94%" fill="rgba(255,255,255,0.68)" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600" text-anchor="middle">Replace with profile image</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="78" y1="48" x2="854" y2="1046" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#516879"/>
+      <stop offset="0.55" stop-color="#2E3D49"/>
+      <stop offset="1" stop-color="#1B2732"/>
+    </linearGradient>
+  </defs>
+</svg>

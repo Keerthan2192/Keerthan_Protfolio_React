@@ -1,0 +1,17 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="42" fill="url(#paint0_linear_1_2)"/>
+  <rect x="118" y="110" width="964" height="540" rx="34" fill="rgba(255,255,255,0.08)"/>
+  <rect x="200" y="186" width="330" height="390" rx="34" fill="rgba(255,255,255,0.14)"/>
+  <rect x="596" y="210" width="354" height="90" rx="30" fill="rgba(255,255,255,0.12)"/>
+  <rect x="596" y="332" width="354" height="90" rx="30" fill="rgba(255,255,255,0.1)"/>
+  <rect x="596" y="454" width="240" height="54" rx="27" fill="#A2DCF6" fill-opacity="0.88"/>
+  <circle cx="360" cy="382" r="88" stroke="#D8F0FF" stroke-opacity="0.85" stroke-width="6"/>
+  <path d="M306 382H414M360 328V436" stroke="#D8F0FF" stroke-opacity="0.85" stroke-width="6" stroke-linecap="round"/>
+  <text x="596" y="604" fill="rgba(255,255,255,0.78)" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">Object Detection App</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="74" y1="66" x2="1104" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#546D7D"/>
+      <stop offset="1" stop-color="#233340"/>
+    </linearGradient>
+  </defs>
+</svg>

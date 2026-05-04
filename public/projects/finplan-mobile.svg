@@ -1,0 +1,19 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="42" fill="url(#paint0_linear_1_2)"/>
+  <rect x="176" y="82" width="308" height="596" rx="42" fill="rgba(255,255,255,0.12)"/>
+  <rect x="218" y="134" width="224" height="42" rx="21" fill="#D7EEFF" fill-opacity="0.9"/>
+  <rect x="218" y="214" width="224" height="154" rx="28" fill="rgba(255,255,255,0.18)"/>
+  <rect x="218" y="398" width="224" height="40" rx="20" fill="rgba(255,255,255,0.18)"/>
+  <rect x="218" y="460" width="224" height="40" rx="20" fill="rgba(255,255,255,0.12)"/>
+  <rect x="218" y="560" width="156" height="46" rx="23" fill="#A0DBF5" fill-opacity="0.88"/>
+  <rect x="562" y="170" width="462" height="96" rx="30" fill="rgba(255,255,255,0.1)"/>
+  <rect x="562" y="300" width="462" height="96" rx="30" fill="rgba(255,255,255,0.12)"/>
+  <rect x="562" y="430" width="462" height="96" rx="30" fill="rgba(255,255,255,0.08)"/>
+  <text x="562" y="610" fill="rgba(255,255,255,0.78)" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">FinPlan Mobile</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="84" y1="72" x2="1090" y2="704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4D6373"/>
+      <stop offset="1" stop-color="#223442"/>
+    </linearGradient>
+  </defs>
+</svg>
