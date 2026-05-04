@@ -3,8 +3,7 @@ import { ExternalLink, Globe, Mail, Phone } from "lucide-react";
 import { siteData } from "@/data/site-data";
 
 const socials = [
-  { label: "Website", href: siteData.profile.website, icon: Globe },
-  { label: "GitHub", href: siteData.profile.github, icon: ExternalLink },
+ { label: "GitHub", href: siteData.profile.github, icon: ExternalLink },
   { label: "LinkedIn", href: siteData.profile.linkedin, icon: ExternalLink },
   { label: "Email", href: `mailto:${siteData.profile.email}`, icon: Mail },
   { label: "Phone", href: `tel:${siteData.profile.phone.replace(/\s+/g, "")}`, icon: Phone },

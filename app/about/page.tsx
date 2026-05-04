@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { SocialLinks } from "@/components/social-links";
 import { siteData } from "@/data/site-data";
 import { fadeUpClass } from "@/lib/utils";
+import { MapPinIcon } from "lucide-react";
 
 export default function AboutPage() {
   return (
@@ -35,13 +36,13 @@ export default function AboutPage() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="glass-subtle rounded-3xl p-5">
-              <p className="text-sm uppercase tracking-[0.24em] text-slate-400">Location</p>
+              <p className="text-sm uppercase tracking-[0.24em] text-slate-400">Location {<MapPinIcon className="inline h-4 w-4" />}</p>
               <p className="mt-3 text-lg font-semibold text-white">{siteData.profile.location}</p>
             </div>
             <div className="glass-subtle rounded-3xl p-5">
-              <p className="text-sm uppercase tracking-[0.24em] text-slate-400">Current Focus</p>
+              <p className="text-sm uppercase tracking-[0.24em] text-slate-400">Currently Focusing In</p>
               <p className="mt-3 text-lg font-semibold text-white">
-                React, React Native, Node.js, MySQL
+                MERN, React Native, Langchain, MySQL
               </p>
             </div>
           </div>
