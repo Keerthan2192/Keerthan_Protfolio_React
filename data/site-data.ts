@@ -114,6 +114,24 @@ export const siteData = {
       live: "#",
     },
     {
+      title: "Freedom Analytics",
+      description:
+        "A community-driven analytics platform where I contributed to frontend enhancements, API integrations, and performance optimizations.",
+      techStack: ["React.js", "Redux", "Node.js", "Express.js", "Python", "MySQL"],
+      image: "/projects/fa.png",
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "StockI",
+      description:
+        "A stock trading platform where I developed responsive modules, strengthened frontend consistency, and contributed to scalable full stack workflows.",
+      techStack: ["React.js", "Redux", "Node.js", "Express.js", "Python", "MySQL"],
+      image: "/projects/stocki.png",
+      github: "#",
+      live: "#",
+    },
+    {
       title: "Dhruva",
       description:
         "A stock analysis web application where I developed responsive modules, strengthened frontend consistency, and contributed to scalable full stack workflows.",
@@ -130,8 +148,8 @@ export const siteData = {
         "React.js",
         "Node.js",
         "MySQL",
-        "Pagination",
-        "Search Optimization",
+        "Debounced Search",
+        "Backend Pagination",
       ],
       image: "/projects/finplan.png",
       github: "https://github.com/Keerthan2192",
@@ -142,7 +160,7 @@ export const siteData = {
       description:
         "A financial mobile product built with reusable components, Redux-driven state management, and REST API integration for a smoother user experience.",
       techStack: ["React Native", "Redux", "Node.js", "Express.js", "MySQL"],
-      image: "/projects/finplan-mobile.svg",
+      image: "/projects/fapp.jpeg",
       github: "https://github.com/Keerthan2192",
       live: "#",
     },
