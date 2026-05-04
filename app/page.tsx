@@ -7,7 +7,7 @@ import ReactGA from "react-ga4";
 
 ReactGA.initialize("G-XG3E36PM2H");
 
-ReactGA.send({ hitType: "pageview", page: window.location.pathname });
+// ReactGA.send({ hitType: "pageview", page: window.location.pathname });
 
 export default function HomePage() {
   return (
