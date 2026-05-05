@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { GitBranch, Mail, Phone, MapPin, Bug, Coffee, Lightbulb, Ghost, Beer, Laptop, Flag, Frown, Hash, Apple, Sofa, Sprout, Music, Heart, Wand2, Trees, Bug as BugIcon, Brain, RefreshCw, Zap } from "lucide-react";
+import { GitBranch, Mail, Phone, MapPin, Bug, Coffee, Lightbulb, Ghost, Beer, Laptop, Flag, Frown, Hash, Apple, Sofa, Sprout, Music, Heart, Wand2, Trees, Bug as BugIcon, Brain, RefreshCw, Zap, Monitor } from "lucide-react";
 import { siteData } from "@/data/site-data";
 import { useState, useEffect } from "react";
 import React from "react";
@@ -27,18 +27,30 @@ const devJokes = [
   { text: "Why do programmers hate nature? It has too many bugs!", icon: Trees },
   { text: "What's the difference between a programmer and a non-programmer? The programmer thinks 99 little bugs in the code is a good start!", icon: BugIcon },
   { text: "Why was the function so sad? It had no purpose!", icon: Frown },
-  { text: "What do you call a developer who can't remember their own code? A victim of codenesia!", icon: Brain }
+  { text: "What do you call a developer who can't remember their own code? A victim of codenesia!", icon: Brain },
+  { text: "Programming is like sex. One mistake and you have to support it for the rest of your life.", icon: Heart },
+  { text: "Debugging is like being the detective in a crime movie where you’re also the murderer.", icon: Brain },
+  { text: "What’s the first step in understanding Recursion? To understand recursion, you have to first understand recursion.", icon: Brain },
+  { text: "Life of a programmer 'It doesn't work.... why?' - 'It works..... Why?'", icon: Trees },
+  { text: "It works on my machine", icon: Monitor },
+  { text: "In case of fire, Git commit, Git push, exit building", icon: Monitor },
+  { text: "Programer's life: Coffee > Code > Repeat", icon: Monitor },
+  { text: "Programmer - /'pro'-'gra'-'mer'| noun | an organism that turns coffee into code", icon: Wand2 },
 ];
 
 export function Footer() {
   const [currentJoke, setCurrentJoke] = useState<{text: string, icon: React.ComponentType<{size?: number}>}>({text: "", icon: Bug});
 
-  useEffect(() => {
-    const getRandomJoke = () => {
-      const randomIndex = Math.floor(Math.random() * devJokes.length);
-      return devJokes[randomIndex];
-    };
+  const getRandomJoke = () => {
+    const randomIndex = Math.floor(Math.random() * devJokes.length);
+    return devJokes[randomIndex];
+  };
 
+  const refreshJoke = () => {
+    setCurrentJoke(getRandomJoke());
+  };
+
+  useEffect(() => {
     setCurrentJoke(getRandomJoke());
 
     const handleVisibilityChange = () => {
@@ -135,10 +147,14 @@ export function Footer() {
                   "{currentJoke.text}"
                 </p>
               </div>
-              <p className="mt-3 text-xs text-slate-400 flex items-center gap-1">
-                <RefreshCw size={12} />
-                Refresh for a new joke!
-              </p>
+              <button
+                onClick={refreshJoke}
+                className="mt-3 text-xs text-slate-400 hover:text-cyan-400 transition-colors flex items-center gap-1 group cursor-pointer"
+                aria-label="Get a new joke"
+              >
+                <RefreshCw size={12} className="group-hover:rotate-180 transition-transform duration-500" />
+                <span>Click here for a new joke!</span>
+              </button>
             </div>
           </motion.div>
         </div>
