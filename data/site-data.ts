@@ -7,7 +7,7 @@ export const siteData = {
     title: "Full Stack Developer",
     subtitle:
       "Full stack developer experienced in React, React Native, Node.js, Express, MySQL, and RESTful APIs with a strong eye for responsive UI and performance.",
-    tagline: "Hi I am Keerthan",
+    tagline: "Hi, I’m Keerthan",
     about:
       "I build polished web and mobile experiences that stay fast, readable, and practical. My work sits at the intersection of responsive frontend systems, reliable backend services, and thoughtful product detail.",
     longBio:
