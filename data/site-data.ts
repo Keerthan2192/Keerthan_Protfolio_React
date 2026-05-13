@@ -108,10 +108,19 @@ export const siteData = {
       title: "RAG in Help Ticket",
       description:
         "Implemented a Retrieval-Augmented Generation (RAG) system to enhance help ticket resolution by providing context-aware responses.",
-      techStack: ["Node.js", "Express.js", "LangChain.js", "MySQL"],
+      techStack: ["Node.js", "Express.js", "LangChain.js","RAG", "MySQL"],
       image: "/projects/help.png",
       github: "#",
       live: "#",
+    },
+     {
+      title: "MailMuse AI",
+      description:
+        "Built an AI-powered mail generation system using OpenRouter, React, Next.js, Tailwind CSS, and AWS to generate human-like emails and subjects from user input.",
+      techStack: ["React", "Next.js", "Tailwind CSS", "AWS", "OpenRouter"],
+      image: "/projects/mailmuse.png",
+      github: "https://github.com/Keerthan2192/ai_mailer_client",
+      live: "http://13.127.241.56:3000/",
     },
     {
       title: "Freedom Analytics",
@@ -152,7 +161,7 @@ export const siteData = {
         "Backend Pagination",
       ],
       image: "/projects/finplan.png",
-      github: "https://github.com/Keerthan2192",
+      github: "#",
       live: "#",
     },
     {
@@ -161,7 +170,7 @@ export const siteData = {
         "A financial mobile product built with reusable components, Redux-driven state management, and REST API integration for a smoother user experience.",
       techStack: ["React Native", "Redux", "Node.js", "Express.js", "MySQL"],
       image: "/projects/fapp.jpeg",
-      github: "https://github.com/Keerthan2192",
+      github: "#",
       live: "#",
     },
     {
@@ -170,7 +179,7 @@ export const siteData = {
         "A temple management website built with WordPress and Elementor, featuring responsive design, multilingual support, and integrated booking forms.",
       techStack: ["WordPress", "Elementor", "PHP", "MySQL", "Multilingual"],
       image: "/projects/temple.png",
-      github: "https://github.com/Keerthan2192",
+      github: "#",
       live: "#",
     },
     {
@@ -179,7 +188,7 @@ export const siteData = {
         "A spiritual community website built with WordPress and Elementor, featuring responsive design, multilingual support, and integrated event management.",
       techStack: ["WordPress", "Elementor", "PHP", "MySQL", "Multilingual"],
       image: "/projects/air.png",
-      github: "https://github.com/Keerthan2192",
+      github: "#",
       live: "#",
     },
     {
@@ -194,7 +203,7 @@ export const siteData = {
         "TensorFlow.js",
       ],
       image: "/projects/image.webp",
-      github: "https://github.com/Keerthan2192",
+      github: "#",
       live: "#",
     },
   ],
